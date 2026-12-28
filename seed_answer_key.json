@@ -1,0 +1,106 @@
+{
+  "table": "public.dq_test_profiles",
+  "row_count": 1000,
+  "issues": [
+    {
+      "type": "missing_required",
+      "columns": [
+        "first_name"
+      ],
+      "row_keys": [
+        "fake-0001"
+      ]
+    },
+    {
+      "type": "missing_required",
+      "columns": [
+        "last_name"
+      ],
+      "row_keys": [
+        "fake-0002"
+      ]
+    },
+    {
+      "type": "invalid_email",
+      "columns": [
+        "email"
+      ],
+      "row_keys": [
+        "fake-0003"
+      ]
+    },
+    {
+      "type": "invalid_phone",
+      "columns": [
+        "phone"
+      ],
+      "row_keys": [
+        "fake-0004"
+      ]
+    },
+    {
+      "type": "out_of_range",
+      "columns": [
+        "years_experience"
+      ],
+      "row_keys": [
+        "fake-0005"
+      ]
+    },
+    {
+      "type": "out_of_range",
+      "columns": [
+        "years_experience"
+      ],
+      "row_keys": [
+        "fake-0006"
+      ]
+    },
+    {
+      "type": "whitespace",
+      "columns": [
+        "city"
+      ],
+      "row_keys": [
+        "fake-0007"
+      ]
+    },
+    {
+      "type": "casing",
+      "columns": [
+        "state_code"
+      ],
+      "row_keys": [
+        "fake-0008"
+      ]
+    },
+    {
+      "type": "exact_duplicate",
+      "row_keys": [
+        "fake-0010",
+        "fake-0011"
+      ]
+    },
+    {
+      "type": "near_duplicate",
+      "columns": [
+        "first_name",
+        "last_name",
+        "email"
+      ],
+      "row_keys": [
+        "fake-0020",
+        "fake-0021"
+      ]
+    },
+    {
+      "type": "casing",
+      "columns": [
+        "email"
+      ],
+      "row_keys": [
+        "fake-0021"
+      ]
+    }
+  ]
+}
